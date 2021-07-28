@@ -1,7 +1,7 @@
 # Current Prototype implementation
 
 * Implements OAuth-Flow between a WP-Server running [this plugin](https://wp-oauth.com/) and the Nakama Backend 
-* Nakama-Backend reads WP-User Data and updates the nk user record with the wp user as  `user.custom_id` 
+* Nakama-Backend reads WP-User Data and updates the nk user record with the wp user as  `user.custom_id` and saves the access token in the users storage engine collection
 
 ## Limitations/Problems
 
