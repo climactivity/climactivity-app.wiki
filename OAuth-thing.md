@@ -1,11 +1,12 @@
 # Current Prototype implementation
+### How to OAuth
+
+![A very helpful diagram](https://lucid.app/publicSegments/view/a8de9ee5-8034-4f81-a20b-34de540f20c5/image.png)
 
 * Implements OAuth-Flow between a WP-Server running [this plugin](https://wp-oauth.com/) and the Nakama Backend 
 * Nakama-Backend reads WP-User Data and updates the nk user record with the wp user as  `user.custom_id` and saves the access token in the users storage engine collection
 
-### How to OAuth
 
-![A very helpful diagram](https://lucid.app/publicSegments/view/a8de9ee5-8034-4f81-a20b-34de540f20c5/image.png)
 
 ## Limitations/Problems
 
